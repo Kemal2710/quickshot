@@ -1,0 +1,12 @@
+anthropic
+openai
+python-dotenv
+pyautogui
+pillow
+requests
+beautifulsoup4
+keyboard
+pyperclip
+sounddevice
+numpy
+SpeechRecognition
